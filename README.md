@@ -31,7 +31,10 @@ repository yet.
 ├── seminar_1/                   First seminar and project report
 │   ├── Junior_project_seminar1_.pdf
 │   └── junior_project_report_f.pdf
-├── seminar_2/                   Second seminar (empty for now)
+├── seminar_2/                   Second seminar
+│   ├── Vanguard_Project_Report.pdf
+│   ├── Seminar_2.pdf            Presentation
+│   └── شروط_فنية_مشروع_فصلي.pdf
 └── mine_ws/                     ROS 2 workspace
     └── src/mine_bot_description/
         ├── launch/sim.launch.py Simulation launch file
