@@ -19,8 +19,7 @@ The repository contains the robot model and its Gazebo simulation:
   bridges its topics to ROS 2
 
 Mapping, coverage path planning and the landmine detection model are described
-in the [report](seminar_1/junior_project_report_f.pdf), but their code is not in this
-repository yet.
+in the [report](seminar_2/Vanguard_Project_Report.pdf).
 
 ## Repository layout
 
