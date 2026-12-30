@@ -19,7 +19,7 @@ The repository contains the robot model and its Gazebo simulation:
   bridges its topics to ROS 2
 
 Mapping, coverage path planning and the landmine detection model are described
-in the [report](docs/junior_project_report_f.pdf), but their code is not in this
+in the [report](seminar_1/junior_project_report_f.pdf), but their code is not in this
 repository yet.
 
 ## Repository layout
@@ -27,10 +27,11 @@ repository yet.
 ```text
 .
 ├── assets/images/               Robot concept design
-├── docs/
-│   ├── junior_project_report_f.pdf
+├── research_paper/              Research papers the project draws on
+├── seminar_1/                   First seminar and project report
 │   ├── Junior_project_seminar1_.pdf
-│   └── references/              Research papers the project draws on
+│   └── junior_project_report_f.pdf
+├── seminar_2/                   Second seminar (empty for now)
 └── mine_ws/                     ROS 2 workspace
     └── src/mine_bot_description/
         ├── launch/sim.launch.py Simulation launch file
