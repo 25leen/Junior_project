@@ -33,6 +33,7 @@ in the [report](seminar_2/Vanguard_Project_Report.pdf).
 ├── seminar_2/                   Second seminar
 │   ├── Vanguard_Project_Report.pdf
 │   ├── Seminar_2.pdf            Presentation
+│   ├── vanguard_sim_demo.mp4    Simulation demo video
 │   └── شروط_فنية_مشروع_فصلي.pdf
 └── mine_ws/                     ROS 2 workspace
     └── src/mine_bot_description/
